@@ -5,11 +5,8 @@ const CONFIG = {
   // Link do checkout (Hotmart, Kiwify, Eduzz...). Todos os botões "data-checkout" usam este link.
   checkoutUrl: "#oferta",
 
-  // Data em que a oferta de lançamento termina (AAAA-MM-DDTHH:MM:SS, horário de Brasília)
-  offerEnds: "2027-01-31T23:59:59-03:00",
-
   // Preço exibido na oferta
-  price: { int: "[47]", cents: ",00" },
+  price: { int: "37", cents: ",00" },
 };
 
 // Aulas do curso: troque "[Nome do design]" pelo nome de cada design.
@@ -31,22 +28,6 @@ const AULAS = [
 document.querySelectorAll("[data-checkout]").forEach((a) => (a.href = CONFIG.checkoutUrl));
 document.querySelectorAll("[data-price-int]").forEach((el) => (el.textContent = CONFIG.price.int));
 document.querySelectorAll("[data-price-cents]").forEach((el) => (el.textContent = CONFIG.price.cents));
-
-/* =========================================================
-   Contagem regressiva
-   ========================================================= */
-function updateCountdown() {
-  const diff = Math.max(0, new Date(CONFIG.offerEnds) - new Date());
-  const days = Math.ceil(diff / 86400000);
-  const h = Math.floor((diff % 86400000) / 3600000);
-  const m = Math.floor((diff % 3600000) / 60000);
-  document.querySelectorAll("[data-countdown-days]").forEach((el) => (el.textContent = days));
-  document.querySelectorAll("[data-countdown-text]").forEach(
-    (el) => (el.textContent = diff > 0 ? `${Math.floor(diff / 86400000)}d ${h}h ${m}min` : "hoje")
-  );
-}
-updateCountdown();
-setInterval(updateCountdown, 30000);
 
 /* =========================================================
    Comparação (arraste)

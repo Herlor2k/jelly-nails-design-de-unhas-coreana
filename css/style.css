@@ -123,12 +123,28 @@ a { color: inherit; }
 .trust { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 18px; font-size: 14px; color: var(--muted); }
 .trust li::first-letter { color: var(--ok); font-weight: 700; }
 
-.countdown {
-  margin-top: 30px; display: inline-flex; align-items: center; gap: 14px; text-align: left;
-  padding: 14px 22px; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow);
+/* Destaque de entrega (WhatsApp + e-mail) */
+.delivery-chip {
+  margin-top: 22px; display: flex; align-items: center; gap: 12px; text-align: left;
+  padding: 12px 16px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow);
+  font-size: 14px; color: var(--muted); max-width: 420px;
 }
-.countdown strong { font-family: var(--font-title); font-size: 46px; color: var(--accent); line-height: 1; }
-.countdown span { font-size: 13px; color: var(--muted); line-height: 1.35; }
+.delivery-chip strong { color: var(--text); }
+.delivery-chip__icons { display: flex; flex: 0 0 auto; }
+.delivery-chip__icons .ic + .ic { margin-left: -8px; }
+.ic {
+  display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  border: 2px solid #fff; color: transparent; font-size: 0; overflow: hidden; background-repeat: no-repeat; background-position: center; background-size: 58%;
+}
+.ic--wa { background-color: #25d366; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z'/%3E%3C/svg%3E"); }
+.ic--mail { background-color: var(--accent); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/svg%3E"); }
+.ic--big { width: 48px; height: 48px; border: 0; flex: 0 0 auto; }
+
+.delivery { margin-top: 18px; display: grid; gap: 10px; text-align: left; }
+.delivery__item { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 16px; background: var(--bg-alt); }
+.delivery__item strong { display: block; font-size: 16px; }
+.delivery__item small { color: var(--muted); font-size: 13px; }
+.delivery__note { font-size: 13px; color: var(--muted); text-align: center; }
 
 /* ---------- Comparação (arraste) ---------- */
 .compare {
@@ -375,26 +391,23 @@ a { color: inherit; }
 }
 
 /* =========================================================
-   DESKTOP
+   TELAS MAIORES
+   A página é desenhada para o celular. No computador ela
+   continua em uma coluna, só com mais respiro.
    ========================================================= */
 @media (min-width: 768px) {
   body { padding-bottom: 0; }
   .sticky-cta { display: none; }
-  .section { padding: 110px 0; }
-  .grid--2 { grid-template-columns: repeat(2, 1fr); }
+  .container { max-width: 680px; }
+  .hero .container { max-width: 760px; }
+  .section { padding: 96px 0; }
   .grid--4 { grid-template-columns: repeat(4, 1fr); }
   .stats { grid-template-columns: repeat(4, 1fr); }
-  .process { grid-template-columns: repeat(5, 1fr); }
-  .process li { flex-direction: column; text-align: center; padding: 18px 12px; }
-  .modules { grid-template-columns: repeat(2, 1fr); }
-  .module--featured { grid-column: 1 / -1; }
-  .persona-list { grid-template-columns: repeat(2, 1fr); }
-  .persona:last-child { grid-column: 1 / -1; }
-  .bonus-list { grid-template-columns: repeat(3, 1fr); }
-  .tabs__panel.is-active { grid-template-columns: 1.1fr 1fr; align-items: center; }
-  .tabs__panel h3 { grid-column: 1 / -1; }
-  .teacher { grid-template-columns: auto 1fr; text-align: left; justify-items: start; align-items: center; gap: 32px; padding: 36px; }
-  .guarantee { grid-template-columns: auto 1fr; gap: 40px; }
-  .compare { min-height: 290px; }
-  .compare__side { padding: 40px; }
+  .compare__side { padding: 36px; }
 }
+
+/* Valores de mercado em 2 colunas também no celular */
+.info-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+.info-grid div { padding: 14px; }
+.info-grid span { font-size: 11px; letter-spacing: .06em; }
+.info-grid strong { font-size: 16px; line-height: 1.3; display: block; margin-top: 4px; }
