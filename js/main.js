@@ -6,20 +6,20 @@ const CONFIG = {
   checkoutUrl: "#oferta",
 
   // Preço exibido na oferta
-  price: { int: "37", cents: ",00" },
+  price: { int: "9", cents: ",90" },
 };
 
 // Aulas do curso: nome de cada design.
 // Para usar uma foto no lugar do ícone, preencha o campo "img" (ex.: "IMG/aula-01.jpg").
 const AULAS = [
-  { name: "Jardim Noturno em Aurora Púrpura", img: "IMG/aulas/print-01-thumb.webp" },
+  { name: "Jardín Nocturno en Aurora Púrpura", img: "IMG/aulas/print-01-thumb.webp" },
   { name: "Midnight Dark Balletcore 🌙", img: "IMG/aulas/print-02-thumb.webp" },
-  { name: "Borboleta lavanda 🦋", img: "IMG/aulas/print-03-thumb.webp" },
-  { name: "Efeito Vidro Transparente ✨", img: "IMG/aulas/print-04-thumb.webp" },
-  { name: "Unhas xadrez rosa-marrom", img: "IMG/aulas/print-05-thumb.webp" },
-  { name: "Clean Girl Transparentes, Francesinha", img: "IMG/aulas/print-06-thumb.webp" },
-  { name: "Unhas de Melancia Suculentas e Doces!", img: "IMG/aulas/print-07-thumb.webp" },
-  { name: "Angelcore lindo 💖", img: "IMG/aulas/print-08-thumb.webp" },
+  { name: "Mariposa lavanda 🦋", img: "IMG/aulas/print-03-thumb.webp" },
+  { name: "Efecto Vidrio Transparente ✨", img: "IMG/aulas/print-04-thumb.webp" },
+  { name: "Uñas a cuadros rosa y marrón", img: "IMG/aulas/print-05-thumb.webp" },
+  { name: "Clean Girl transparentes con francesa", img: "IMG/aulas/print-06-thumb.webp" },
+  { name: "¡Uñas de sandía jugosas y dulces!", img: "IMG/aulas/print-07-thumb.webp" },
+  { name: "Angelcore hermoso 💖", img: "IMG/aulas/print-08-thumb.webp" },
 ];
 
 /* =========================================================
@@ -66,12 +66,12 @@ if (modulesBox) {
   modulesBox.innerHTML =
     `<div class="module module--featured">
       <span class="module__thumb module__thumb--book"><img src="IMG/mockup-guia-base.webp" alt="" loading="lazy"></span>
-      <div><span class="module__n">COMECE AQUI</span><span class="module__name">Guia base em PDF: tudo o que você precisa saber antes da prática</span></div>
+      <div><span class="module__n">EMPIEZA AQUÍ</span><span class="module__name">Guía base en PDF: todo lo que necesitas saber antes de la práctica</span></div>
     </div>` +
     AULAS.map(({ name, img }, i) => `
       <div class="module module--aula${i >= 2 ? ` module--fade module--fade-${i - 1}` : ""}"${i >= 2 ? ' aria-hidden="true"' : ""}>
         <span class="module__thumb module__thumb--video">${img ? `<img src="${img}" alt="" loading="lazy">` : "💅"}<span class="play" aria-hidden="true"></span></span>
-        <div><span class="module__n">AULA ${String(i + 1).padStart(2, "0")}</span><span class="module__name">${name}</span></div>
+        <div><span class="module__n">CLASE ${String(i + 1).padStart(2, "0")}</span><span class="module__name">${name}</span></div>
       </div>`).join("");
 }
 

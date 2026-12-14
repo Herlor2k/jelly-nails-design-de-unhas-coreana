@@ -467,3 +467,12 @@ a { color: inherit; }
 /* Mockup no card "Comece aqui" */
 .module__thumb--book { width: 112px; height: 110px; background: none; border-radius: 0; }
 .module__thumb--book img { width: 112px; height: 110px; object-fit: contain; border-radius: 0; filter: drop-shadow(0 6px 8px rgba(110,18,56,.25)); }
+
+/* ---------- Precio por país ---------- */
+.countries__title { font-family: var(--font-title); font-weight: 600; font-size: 20px; margin: 28px 0 12px; }
+.countries { display: grid; gap: 10px; margin-bottom: 10px; }
+.countries div { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; padding: 14px 16px; border-radius: 16px; background: var(--card, #fff); border: 1px solid var(--line); }
+.countries span { font-weight: 600; }
+.countries strong { color: var(--accent); font-family: var(--font-title); font-size: 18px; text-align: right; }
+.countries small { grid-column: 2; text-align: right; color: var(--muted); font-size: 12px; }
+@media (min-width: 768px) { .countries { grid-template-columns: repeat(3, 1fr); } .countries div { grid-template-columns: 1fr; } .countries strong, .countries small { text-align: left; grid-column: auto; } }
