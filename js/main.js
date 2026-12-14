@@ -12,14 +12,14 @@ const CONFIG = {
 // Aulas do curso: troque "[Nome do design]" pelo nome de cada design.
 // Para usar uma foto no lugar do ícone, preencha o campo "img" (ex.: "IMG/aula-01.jpg").
 const AULAS = [
-  { name: "[Nome do design 1]", img: "" },
-  { name: "[Nome do design 2]", img: "" },
-  { name: "[Nome do design 3]", img: "" },
-  { name: "[Nome do design 4]", img: "" },
-  { name: "[Nome do design 5]", img: "" },
-  { name: "[Nome do design 6]", img: "" },
-  { name: "[Nome do design 7]", img: "" },
-  { name: "[Nome do design 8]", img: "" },
+  { name: "[Nome do design 1]", img: "IMG/aulas/print-01-thumb.webp" },
+  { name: "[Nome do design 2]", img: "IMG/aulas/print-02-thumb.webp" },
+  { name: "[Nome do design 3]", img: "IMG/aulas/print-03-thumb.webp" },
+  { name: "[Nome do design 4]", img: "IMG/aulas/print-04-thumb.webp" },
+  { name: "[Nome do design 5]", img: "IMG/aulas/print-05-thumb.webp" },
+  { name: "[Nome do design 6]", img: "IMG/aulas/print-06-thumb.webp" },
+  { name: "[Nome do design 7]", img: "IMG/aulas/print-07-thumb.webp" },
+  { name: "[Nome do design 8]", img: "IMG/aulas/print-08-thumb.webp" },
 ];
 
 /* =========================================================
@@ -58,18 +58,6 @@ document.querySelectorAll("[data-tabs]").forEach((tabs) => {
 });
 
 /* =========================================================
-   Cartão "mostrar resposta"
-   ========================================================= */
-document.querySelectorAll("[data-flipcard]").forEach((card) => {
-  const btn = card.querySelector("[data-flipcard-btn]");
-  const answer = card.querySelector(".flipcard__answer");
-  btn.addEventListener("click", () => {
-    answer.hidden = !answer.hidden;
-    btn.textContent = answer.hidden ? "Mostrar resposta" : "Esconder resposta";
-  });
-});
-
-/* =========================================================
    Lista: guia base + 8 aulas
    ========================================================= */
 const modulesBox = document.querySelector("[data-modules]");
@@ -81,8 +69,8 @@ if (modulesBox) {
       <div><span class="module__n">COMECE AQUI</span><span class="module__name">Guia base em PDF: tudo o que você precisa saber antes da prática</span></div>
     </div>` +
     AULAS.map(({ name, img }, i) => `
-      <div class="module">
-        ${thumb(img, "💅")}
+      <div class="module module--aula${i >= 2 ? ` module--fade module--fade-${i - 1}` : ""}"${i >= 2 ? ' aria-hidden="true"' : ""}>
+        <span class="module__thumb module__thumb--video">${img ? `<img src="${img}" alt="" loading="lazy">` : "💅"}<span class="play" aria-hidden="true"></span></span>
         <div><span class="module__n">AULA ${String(i + 1).padStart(2, "0")}</span><span class="module__name">${name}</span></div>
       </div>`).join("");
 }

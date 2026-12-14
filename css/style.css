@@ -203,17 +203,6 @@ a { color: inherit; }
 .teacher p { color: #ffd9e6; }
 .teacher .eyebrow { color: #ff9cbf; margin-bottom: 6px; }
 
-/* ---------- Cartão interativo ---------- */
-.flipcard {
-  margin-top: 20px; padding: 28px; border-radius: var(--radius);
-  background: linear-gradient(135deg, #fff, var(--bg-alt)); border: 1px solid var(--line);
-  display: grid; gap: 12px; justify-items: start;
-}
-.flipcard__tag { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-dark); }
-.flipcard__module { font-size: 13px; color: var(--muted); }
-.flipcard__question { font-family: var(--font-title); font-weight: 500; font-size: 23px; line-height: 1.3; }
-.flipcard__answer { padding: 16px; border-radius: 14px; background: #eafaf1; border-left: 4px solid var(--ok); }
-
 /* ---------- Grids ---------- */
 .grid { display: grid; gap: 16px; }
 .grid--2 { grid-template-columns: 1fr; }
@@ -411,3 +400,35 @@ a { color: inherit; }
 .info-grid div { padding: 14px; }
 .info-grid span { font-size: 11px; letter-spacing: .06em; }
 .info-grid strong { font-size: 16px; line-height: 1.3; display: block; margin-top: 4px; }
+
+/* ---------- Foto da professora e capas ---------- */
+.teacher__photo { width: 220px; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%; border-radius: 20px; border: 4px solid rgba(255,255,255,.18); box-shadow: 0 14px 34px rgba(0,0,0,.28); }
+.teacher h3 span { font-weight: 500; opacity: .85; }
+.covers { display: flex; justify-content: center; gap: 14px; margin-top: 18px; }
+.covers img { width: 44%; max-width: 200px; border-radius: 8px; box-shadow: 0 12px 28px rgba(110,18,56,.22); }
+.covers img:first-child { transform: rotate(-4deg); }
+.covers img:last-child { transform: rotate(4deg); }
+.bonus__cover { width: 150px; justify-self: center; border-radius: 8px; box-shadow: 0 12px 28px rgba(110,18,56,.22); }
+
+/* ---------- Prints das aulas (vídeo) ---------- */
+.play {
+  position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; transform: translate(-50%, -50%);
+  border-radius: 50%; background: rgba(236,47,114,.92); box-shadow: 0 6px 20px rgba(110,18,56,.35), 0 0 0 6px rgba(255,255,255,.35);
+}
+.play::after {
+  content: ""; position: absolute; left: 53%; top: 50%; transform: translate(-50%, -50%);
+  border-style: solid; border-width: 10px 0 10px 16px; border-color: transparent transparent transparent #fff;
+}
+.video-thumb { position: relative; margin-top: 18px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
+.video-thumb img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.module__thumb--video { position: relative; width: 112px; height: 63px; border-radius: 12px; overflow: hidden; }
+.module__thumb--video .play { width: 30px; height: 30px; box-shadow: 0 3px 10px rgba(110,18,56,.35), 0 0 0 3px rgba(255,255,255,.35); }
+.module__thumb--video .play::after { border-width: 6px 0 6px 9px; }
+/* Aulas somem uma a uma a partir da 3ª */
+.module--fade { pointer-events: none; user-select: none; }
+.module--fade:hover { transform: none; border-color: var(--line); }
+.module--fade-1 { opacity: .7; }
+.module--fade-2 { opacity: .45; filter: blur(1px); }
+.module--fade-3 { opacity: .25; filter: blur(2px); }
+.module--fade-4 { opacity: .1; filter: blur(3px); }
+.module--fade-5, .module--fade-6 { display: none; }
