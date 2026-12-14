@@ -376,33 +376,39 @@
         <h2 class="section__title">Cuánto puedes cobrar por una Jelly Nail</h2>
         <p class="section__lead">En América Latina, un esmaltado en gel o semipermanente cuesta en promedio entre US$&nbsp;10 y US$&nbsp;30, según el país, la ciudad y el salón. La Jelly Nail es una técnica decorada que muy pocas ofrecen, y por eso se cobra en la parte alta de ese rango o por encima.</p>
 
-        <div class="income">
-          <span class="income__label">Facturación posible al mes</span>
-          <span class="income__sub">Atendiendo a 3 clientas por día, 4 días a la semana, a US$&nbsp;20</span>
-          <strong class="income__value">US$&nbsp;960</strong>
-          <p>Trabajando desde casa y con tus propios horarios</p>
-        </div>
-
-        <h3 class="countries__title">Jelly Nail completa: precio sugerido por país</h3>
-        <div class="countries">
-          <div><span>México</span><strong>US$&nbsp;20 a US$&nbsp;30</strong><small>unos $400 a $600 MXN</small></div>
-          <div><span>Colombia</span><strong>US$&nbsp;15 a US$&nbsp;30</strong><small>unos $55.000 a $110.000 COP</small></div>
-          <div><span>Chile</span><strong>US$&nbsp;20 a US$&nbsp;30</strong><small>unos $20.000 a $30.000 CLP</small></div>
-          <div><span>Perú</span><strong>US$&nbsp;15 a US$&nbsp;25</strong><small>unos S/&nbsp;50 a S/&nbsp;90</small></div>
-          <div><span>Argentina</span><strong>US$&nbsp;15 a US$&nbsp;25</strong><small>unos $25.000 a $40.000 ARS</small></div>
-          <div><span>Ecuador</span><strong>US$&nbsp;18 a US$&nbsp;28</strong><small>se cobra en dólares</small></div>
-          <div><span>Panamá</span><strong>US$&nbsp;25 a US$&nbsp;35</strong><small>se cobra en dólares (balboas)</small></div>
-          <div><span>Costa Rica</span><strong>US$&nbsp;25 a US$&nbsp;35</strong><small>unos ₡11.000 a ₡16.000</small></div>
+        <div class="income" data-calc>
+          <span class="income__label">Calcula tu facturación al mes</span>
+          <strong class="income__value">US$&nbsp;<span data-calc-total>960</span></strong>
+          <span class="income__sub">Mueve los controles y personaliza tu cálculo</span>
+          <div class="calc">
+            <label class="calc__row"><span>Clientas por día <b data-calc-out="clients">3</b></span><input type="range" min="1" max="8" step="1" value="3" data-calc-in="clients"></label>
+            <label class="calc__row"><span>Días por semana <b data-calc-out="days">4</b></span><input type="range" min="1" max="7" step="1" value="4" data-calc-in="days"></label>
+            <label class="calc__row"><span>Precio por servicio <b>US$&nbsp;<span data-calc-out="price">20</span></b></span><input type="range" min="10" max="40" step="1" value="20" data-calc-in="price"></label>
+          </div>
         </div>
 
         <div class="grid grid--2 info-grid">
+          <div><span>Jelly Nail completa</span><strong>US$&nbsp;20 en promedio</strong></div>
           <div><span>Mantenimiento</span><strong>US$&nbsp;12 a US$&nbsp;25</strong></div>
-          <div><span>Decoración extra (por uña)</span><strong>US$&nbsp;0,50 a US$&nbsp;3</strong></div>
           <div><span>Material por servicio</span><strong>Unos US$&nbsp;2</strong></div>
           <div><span>Tiempo por clienta</span><strong>1 h 30 a 2 h</strong></div>
         </div>
 
-        <p class="note">Rangos aproximados calculados a partir de precios de esmaltado en gel, semipermanente y soft gel publicados en diciembre de 2026 por salones y agendas en línea de cada país, con un tipo de cambio de unos 20 MXN, 3.600 COP, 1.030 CLP, 3,47 PEN, 1.640 ARS y 445 CRC por dólar (Ecuador y Panamá usan el dólar). Los precios cambian mucho de una ciudad a otra: usa la guía de precios para calcular el tuyo. La facturación es un ejemplo de cálculo, no una promesa: los resultados dependen de la dedicación, la práctica, la zona y la cantidad de clientas de cada alumna.</p>
+        <details class="country-prices">
+          <summary>Ver precio promedio por país</summary>
+          <ul>
+            <li>México <span>US$ 20–30 · $400–600 MXN</span></li>
+            <li>Colombia <span>US$ 15–30 · $55.000–110.000 COP</span></li>
+            <li>Chile <span>US$ 20–30 · $20.000–30.000 CLP</span></li>
+            <li>Perú <span>US$ 15–25 · S/ 50–90</span></li>
+            <li>Argentina <span>US$ 15–25 · $25.000–40.000 ARS</span></li>
+            <li>Ecuador <span>US$ 18–28</span></li>
+            <li>Panamá <span>US$ 25–35</span></li>
+            <li>Costa Rica <span>US$ 25–35 · ₡11.000–16.000</span></li>
+          </ul>
+        </details>
+
+        <p class="note">Rangos aproximados calculados a partir de precios de esmaltado en gel, semipermanente y soft gel publicados en diciembre de 2026 por salones y agendas en línea de cada país, con un tipo de cambio de unos 20 MXN, 3.600 COP, 1.030 CLP, 3,47 PEN, 1.640 ARS y 445 CRC por dólar (Ecuador y Panamá usan el dólar). Los precios cambian mucho de una ciudad a otra: usa la guía de precios para calcular el tuyo. La calculadora es un ejemplo, no una promesa: los resultados dependen de la dedicación, la práctica, la zona y la cantidad de clientas de cada alumna.</p>
       </div>
     </section>
 

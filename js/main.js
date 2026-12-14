@@ -100,3 +100,22 @@ if ("IntersectionObserver" in window) {
   }, { threshold: 0.12 });
   items.forEach((el) => { el.classList.add("reveal"); io.observe(el); });
 }
+
+/* =========================================================
+   Calculadora de facturación (4 semanas por mes)
+   ========================================================= */
+const calc = document.querySelector("[data-calc]");
+if (calc) {
+  const inputs = calc.querySelectorAll("[data-calc-in]");
+  const total = calc.querySelector("[data-calc-total]");
+  const update = () => {
+    const v = {};
+    inputs.forEach((i) => {
+      v[i.dataset.calcIn] = Number(i.value);
+      calc.querySelector(`[data-calc-out="${i.dataset.calcIn}"]`).textContent = i.value;
+    });
+    total.textContent = (v.clients * v.days * 4 * v.price).toLocaleString("es");
+  };
+  inputs.forEach((i) => i.addEventListener("input", update));
+  update();
+}

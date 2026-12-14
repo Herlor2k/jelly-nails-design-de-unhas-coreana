@@ -468,11 +468,16 @@ a { color: inherit; }
 .module__thumb--book { width: 112px; height: 110px; background: none; border-radius: 0; }
 .module__thumb--book img { width: 112px; height: 110px; object-fit: contain; border-radius: 0; filter: drop-shadow(0 6px 8px rgba(110,18,56,.25)); }
 
-/* ---------- Precio por país ---------- */
-.countries__title { font-family: var(--font-title); font-weight: 600; font-size: 20px; margin: 28px 0 12px; }
-.countries { display: grid; gap: 10px; margin-bottom: 10px; }
-.countries div { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; padding: 14px 16px; border-radius: 16px; background: var(--card, #fff); border: 1px solid var(--line); }
-.countries span { font-weight: 600; }
-.countries strong { color: var(--accent); font-family: var(--font-title); font-size: 18px; text-align: right; }
-.countries small { grid-column: 2; text-align: right; color: var(--muted); font-size: 12px; }
-@media (min-width: 768px) { .countries { grid-template-columns: repeat(2, 1fr); } }
+/* ---------- Calculadora e preços por país ---------- */
+.calc { display: grid; gap: 16px; margin-top: 20px; text-align: left; }
+.calc__row { display: grid; gap: 8px; font-size: 14px; color: #ffe3ee; cursor: pointer; }
+.calc__row > span { display: flex; justify-content: space-between; align-items: baseline; }
+.calc__row b { color: #fff; font-size: 16px; }
+.calc input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 99px; background: rgba(255,255,255,.35); outline: none; }
+.calc input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(110,18,56,.4); cursor: pointer; }
+.calc input[type="range"]::-moz-range-thumb { width: 24px; height: 24px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(110,18,56,.4); cursor: pointer; }
+.country-prices { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.country-prices summary { cursor: pointer; font-weight: 600; color: var(--accent-dark); }
+.country-prices ul { list-style: none; margin-top: 8px; display: grid; gap: 4px; }
+.country-prices li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px dashed var(--line); }
+.country-prices li span { white-space: nowrap; }
