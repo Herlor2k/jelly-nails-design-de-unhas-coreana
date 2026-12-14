@@ -475,4 +475,4 @@ a { color: inherit; }
 .countries span { font-weight: 600; }
 .countries strong { color: var(--accent); font-family: var(--font-title); font-size: 18px; text-align: right; }
 .countries small { grid-column: 2; text-align: right; color: var(--muted); font-size: 12px; }
-@media (min-width: 768px) { .countries { grid-template-columns: repeat(3, 1fr); } .countries div { grid-template-columns: 1fr; } .countries strong, .countries small { text-align: left; grid-column: auto; } }
+@media (min-width: 768px) { .countries { grid-template-columns: repeat(2, 1fr); } }
