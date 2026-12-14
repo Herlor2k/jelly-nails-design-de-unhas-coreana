@@ -9,17 +9,17 @@ const CONFIG = {
   price: { int: "37", cents: ",00" },
 };
 
-// Aulas do curso: troque "[Nome do design]" pelo nome de cada design.
+// Aulas do curso: nome de cada design.
 // Para usar uma foto no lugar do ícone, preencha o campo "img" (ex.: "IMG/aula-01.jpg").
 const AULAS = [
-  { name: "[Nome do design 1]", img: "IMG/aulas/print-01-thumb.webp" },
-  { name: "[Nome do design 2]", img: "IMG/aulas/print-02-thumb.webp" },
-  { name: "[Nome do design 3]", img: "IMG/aulas/print-03-thumb.webp" },
-  { name: "[Nome do design 4]", img: "IMG/aulas/print-04-thumb.webp" },
-  { name: "[Nome do design 5]", img: "IMG/aulas/print-05-thumb.webp" },
-  { name: "[Nome do design 6]", img: "IMG/aulas/print-06-thumb.webp" },
-  { name: "[Nome do design 7]", img: "IMG/aulas/print-07-thumb.webp" },
-  { name: "[Nome do design 8]", img: "IMG/aulas/print-08-thumb.webp" },
+  { name: "Jardim Noturno em Aurora Púrpura", img: "IMG/aulas/print-01-thumb.webp" },
+  { name: "Midnight Dark Balletcore 🌙", img: "IMG/aulas/print-02-thumb.webp" },
+  { name: "Borboleta lavanda 🦋", img: "IMG/aulas/print-03-thumb.webp" },
+  { name: "Efeito Vidro Transparente ✨", img: "IMG/aulas/print-04-thumb.webp" },
+  { name: "Unhas xadrez rosa-marrom", img: "IMG/aulas/print-05-thumb.webp" },
+  { name: "Clean Girl Transparentes, Francesinha", img: "IMG/aulas/print-06-thumb.webp" },
+  { name: "Unhas de Melancia Suculentas e Doces!", img: "IMG/aulas/print-07-thumb.webp" },
+  { name: "Angelcore lindo 💖", img: "IMG/aulas/print-08-thumb.webp" },
 ];
 
 /* =========================================================
