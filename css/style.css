@@ -463,3 +463,7 @@ a { color: inherit; }
 /* ---------- Fotos "Assista onde estiver" ---------- */
 .mini-card__img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 14px; }
 .hero__marquee { width: 100%; max-width: 100%; min-width: 0; align-self: stretch; }
+
+/* Mockup no card "Comece aqui" */
+.module__thumb--book { width: 112px; height: 110px; background: none; border-radius: 0; }
+.module__thumb--book img { object-fit: contain; border-radius: 0; filter: drop-shadow(0 6px 8px rgba(110,18,56,.25)); }
