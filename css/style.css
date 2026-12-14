@@ -466,4 +466,4 @@ a { color: inherit; }
 
 /* Mockup no card "Comece aqui" */
 .module__thumb--book { width: 112px; height: 110px; background: none; border-radius: 0; }
-.module__thumb--book img { object-fit: contain; border-radius: 0; filter: drop-shadow(0 6px 8px rgba(110,18,56,.25)); }
+.module__thumb--book img { width: 112px; height: 110px; object-fit: contain; border-radius: 0; filter: drop-shadow(0 6px 8px rgba(110,18,56,.25)); }
