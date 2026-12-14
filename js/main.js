@@ -65,7 +65,7 @@ if (modulesBox) {
   const thumb = (img, icon) => `<span class="module__thumb">${img ? `<img src="${img}" alt="" loading="lazy">` : icon}</span>`;
   modulesBox.innerHTML =
     `<div class="module module--featured">
-      ${thumb("", "📖")}
+      ${thumb("IMG/capa-guia-base.webp", "📖")}
       <div><span class="module__n">COMECE AQUI</span><span class="module__name">Guia base em PDF: tudo o que você precisa saber antes da prática</span></div>
     </div>` +
     AULAS.map(({ name, img }, i) => `
