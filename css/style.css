@@ -441,3 +441,25 @@ a { color: inherit; }
 .compare__side--after { position: relative; inset: auto; }
 .compare__img { width: 100%; max-width: 460px; margin-top: 22px; border-radius: 14px; box-shadow: 0 14px 30px -10px rgba(0,0,0,.4); border: 3px solid rgba(255,255,255,.6); }
 .hero__img { box-shadow: none; border-radius: var(--radius) var(--radius) 0 0; margin-bottom: 0; }
+
+/* ---------- Grid do topo em loop ---------- */
+.hero__img { display: none; }
+.hero__marquee { margin: 24px 0; border-radius: var(--radius); overflow: hidden; box-shadow: 0 18px 40px -14px rgba(110,18,56,.35); }
+.hero__track { display: flex; width: max-content; animation: marquee 45s linear infinite; }
+.hero__track img { height: 260px; width: auto; max-width: none; padding-right: 3px; background: #fff; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .hero__track { animation-duration: 90s; } }
+@media (min-width: 768px) { .hero__track img { height: 380px; } }
+
+/* ---------- Mockups dos e-books ---------- */
+.mockup, .mockups img, .bonus__cover { filter: drop-shadow(0 14px 18px rgba(110,18,56,.22)); }
+.mockup--single { width: 70%; max-width: 280px; margin: 18px auto 0; }
+.mockups { display: flex; justify-content: center; margin-top: 18px; }
+.mockups img { width: 38%; max-width: 200px; }
+.mockups img + img { margin-left: -6%; }
+.mockups img:nth-child(2) { position: relative; z-index: 1; transform: translateY(-6px); }
+.bonus__cover { width: 190px; border-radius: 0; box-shadow: none; }
+
+/* ---------- Fotos "Assista onde estiver" ---------- */
+.mini-card__img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 14px; }
+.hero__marquee { width: 100%; max-width: 100%; min-width: 0; align-self: stretch; }
